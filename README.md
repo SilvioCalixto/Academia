@@ -1,27 +1,21 @@
 # Academia Interação
 
-Site institucional de uma academia fictícia, criado como estudo de front-end com um toque de PHP no formulário de contato.
+Fiz este site como um estudo de front-end, imaginando a página institucional de uma academia. Queria sair um pouco dos exercícios de uma tela só e montar algo com cara de site completo: várias páginas ligadas pelo menu, uma galeria de modalidades e um formulário de contato funcionando com PHP.
 
-As páginas são: início (`index.html`, com banner e artigo de hábitos saudáveis), sobre (`sobre.html`), galeria de modalidades (`galeria.html` — crossfit, muay thai, funcional, zumba, boxe, spinning, natação, pilates, yoga e musculação, com lightbox nas fotos) e contato (`contato.html`). Ao enviar o formulário, o `envia.php` monta a mensagem e tenta dispará-la com a função `mail()` do PHP, levando à página `obrigado.html`.
+Na página inicial coloquei um banner e um artigo sobre hábitos saudáveis. Depois vêm a página sobre a academia, a galeria — com crossfit, muay thai, funcional, zumba, boxe, spinning, natação, pilates, yoga e musculação, usando lightbox para ampliar as fotos — e a página de contato. É nela que entra o único pedaço de back-end do projeto: ao enviar o formulário, o `envia.php` monta a mensagem, tenta dispará-la com a função `mail()` do PHP e leva a pessoa para a página de agradecimento.
 
-## Stack
-
-- HTML e CSS (`css/style.css`)
-- JavaScript apenas via biblioteca Lightbox (com jQuery), em `js/`
-- PHP somente no envio do formulário de contato (`envia.php`)
+Trabalhei com HTML e CSS puros (`css/style.css`), a biblioteca Lightbox com jQuery para a galeria e PHP só nesse envio do formulário. Foi um bom exercício para juntar, num projeto só, a parte visual com um primeiro contato com o lado do servidor.
 
 ## Como abrir
 
-As páginas abrem direto no navegador a partir do `index.html`. Já o formulário de contato só funciona servindo a pasta em um servidor com PHP e envio de e-mail configurado:
+As páginas abrem direto no navegador a partir do `index.html`. Para testar o formulário de contato, sirva a pasta com um servidor PHP:
 
 ```bash
 php -S localhost:8000
 ```
 
-Mesmo assim, o `mail()` depende da configuração do servidor — em ambiente local, o envio tende a falhar.
+O envio em si depende da configuração de e-mail do servidor, então em ambiente local ele pode não completar — o caminho do formulário, da página de contato até a de agradecimento, dá para acompanhar mesmo assim.
 
-## Estado do projeto
+---
 
-Estudo de layout, sem manutenção ativa. Parte do texto ainda é placeholder (o artigo da página inicial é lorem ipsum), então trate o conteúdo como demonstração visual, não como site de uma academia real.
-
-Autor: Silvio Calixto da Silva — [LinkedIn](https://www.linkedin.com/in/silviocalixto/)
+Silvio Calixto da Silva — [LinkedIn](https://www.linkedin.com/in/silviocalixto/)
